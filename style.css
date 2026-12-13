@@ -140,3 +140,33 @@ html {
     margin: 20px auto;
 }
 }
+
+
+section {
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+}
+
+.skills p {
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.skills p:hover {
+    transform: scale(1.08);
+    background-color: #0ea5e9;
+}
+
+nav a {
+    transition: color 0.3s ease;
+}
+
+.resume-btn {
+    transition: transform 0.3s ease;
+}
+
+.resume-btn:hover {
+    transform: scale(1.05);
+}
