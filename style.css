@@ -27,4 +27,20 @@ p {
     text-align: center;
     font-size: 18px;
     margin: 15px;
+    nav {
+    background-color: #1e293b;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
 }
