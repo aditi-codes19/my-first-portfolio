@@ -106,3 +106,27 @@ nav a:hover {
 html {
     scroll-behavior: smooth;
 }
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+        font-size: 15px;
+    }
+
+    #home h1 {
+        font-size: 35px;
+    }
+
+    #home h2 {
+        font-size: 20px;
+    }
+
+    .skills p {
+        margin: 6px;
+        padding: 10px 15px;
+    }
+
+    .project-card {
+        width: 90%;
+    }
+}
