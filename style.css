@@ -102,3 +102,7 @@ nav a:hover {
 .resume-btn:hover {
     background-color: #7dd3fc;
 }
+
+html {
+    scroll-behavior: smooth;
+}
